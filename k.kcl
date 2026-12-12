@@ -1,0 +1,10 @@
+package {
+    name = "observe_hist"
+    version = "0.1.0"
+    license = "MIT"
+}
+dependencies {}
+dev_dependencies {}
+build { entry = "observe_hist.k" output = "build" }
+test { directory = "tests" }
+verification { directory = "verification" }
